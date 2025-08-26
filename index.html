@@ -2,12 +2,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- latest daisyui and tailwind cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@latest/dist/tailwind.min.css" rel="stylesheet">
     <title>Document Version 1</title>
 </head>
 <body>
-    <h1>Welcome to Document Version 1</h1>
-    <p>This is the first version of the document.</p>
-    <a href="index_v2.html">Go to Version 2</a>
-    
+    <!-- wrap all content in main and make the main to take full width  on md and lg and on lg it should be 5 col grid -->
+    <main class="p-4 max-w-7xl xl:max-w-[2048px] mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+        <!-- Card component -->
+        <div class="card bg-base-100 shadow-xl">
+            <div class="card-body">
+                <h1 class="text-3xl font-bold">Welcome to Document Version 1</h1>
+                <p class="">This is the first version of the document.</p>
+                <a href="index_v2.html" class="btn btn-warning border-b mt-8">Go to Version 2</a>
+            </div>
+        </div>
+        <!-- add 3 more card components  -->
+        <div class="card bg-base-100 shadow-xl">
+            <div class="card-body">
+                <h1 class="text-3xl font-bold">Welcome to Document Version 2</h1>
+                <p class="">This is the second version of the document.</p>
+                <a href="index_v3.html" class="btn btn-warning border-b mt-8">Go to Version 3</a>
+            </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl">
+            <div class="card-body">
+                <h1 class="text-3xl font-bold">Welcome to Document Version 3</h1>
+                <p class="">This is the third version of the document.</p>
+                <a href="index_v4.html" class="btn btn-warning border-b mt-8">Go to Version 4</a>
+            </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl">
+            <div class="card-body">
+                <h1 class="text-3xl font-bold">Welcome to Document Version 4</h1>
+                <p class="">This is the fourth version of the document.</p>
+                <a href="index_v5.html" class="btn btn-warning border-b mt-8">Go to Version 5</a>
+            </div>
+        </div>
+        <!--  add 3 more cards -->
+            <div class="card bg-base-100 shadow-xl">
+                <div class="card-body">
+                    <h1 class="text-3xl font-bold">Welcome to Document Version 5</h1>
+                    <p class="">This is the fifth version of the document.</p>
+                    <a href="index_v6.html" class="btn btn-warning border-b mt-8">Go to Version 6</a>
+                </div>
+            </div>
+            <div class="card bg-base-100 shadow-xl">
+                <div class="card-body">
+                    <h1 class="text-3xl font-bold">Welcome to Document Version 6</h1>
+                    <p class="">This is the sixth version of the document.</p>
+                    <a href="index_v7.html" class="btn btn-warning border-b mt-8">Go to Version 7</a>
+                </div>
+            </div>
+            <div class="card bg-base-100 shadow-xl">
+                <div class="card-body">
+                    <h1 class="text-3xl font-bold">Welcome to Document Version 7</h1>
+                    <p class="">This is the seventh version of the document.</p>
+                    <a href="index_v8.html" class="btn btn-warning border-b mt-8">Go to Version 8</a>
+                </div>
+            </div>
+
+    </main>
 </body>
 </html>
